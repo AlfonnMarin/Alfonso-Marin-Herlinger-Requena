@@ -16,4 +16,4 @@ Systems engineer in the **Mithra** hybrid rocket project (Propulsion Department,
 
 ## Contact
 
-[LinkedIn](https://www.linkedin.com/in/YOUR-PROFILE)
+[LinkedIn](https://www.linkedin.com/in/alfonsomarinherlinger/)
